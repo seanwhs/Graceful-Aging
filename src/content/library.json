@@ -1,0 +1,53 @@
+{
+ "generatedAt": "2026-12-19T02:56:14.661Z",
+ "items": [
+  {
+   "category": "stories",
+   "id": "stories-the-kettle-ritual-md",
+   "addedAt": 1797648966757.3054,
+   "title": "The Kettle Ritual",
+   "description": "Auntie Mei discovers that one kind minute can change a whole morning.",
+   "author": "Sean Wong",
+   "tags": [
+    "story",
+    "morning"
+   ],
+   "src": "library/stories/the-kettle-ritual.md",
+   "cover": null,
+   "size": 727,
+   "kind": "markdown"
+  },
+  {
+   "category": "books",
+   "id": "books-active-and-graceful-aging-workbook-docx",
+   "addedAt": 1797648966747.2935,
+   "title": "Active & Graceful Aging — Companion Workbook",
+   "description": "Reflections, action plans, trackers and the fridge sheet.",
+   "author": "Sean Wong",
+   "tags": [
+    "workbook",
+    "download"
+   ],
+   "src": "library/books/Active-And-Graceful-Aging-Workbook.docx",
+   "cover": "img/book-cover.webp",
+   "size": 10082277,
+   "kind": "file"
+  },
+  {
+   "category": "books",
+   "id": "books-active-and-graceful-aging-docx",
+   "addedAt": 1797648966735.2935,
+   "title": "Active & Graceful Aging — the Book",
+   "description": "The full book as a Word document to download, print or share.",
+   "author": "Sean Wong",
+   "tags": [
+    "book",
+    "download"
+   ],
+   "src": "library/books/Active-And-Graceful-Aging.docx",
+   "cover": "img/book-cover.webp",
+   "size": 8675664,
+   "kind": "file"
+  }
+ ]
+}
